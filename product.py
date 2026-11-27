@@ -1,13 +1,13 @@
-shoes=float(input("enter the shoes price:"))
-clothes=float(input("enter the clothes price:"))
-smartphone=float(input("enter the smartphone price:"))
-smart_watch=float(input("enter the smartwatch price:"))
+shoes = float(input("Enter shoes price: "))
+clothes = float(input("Enter clothes price: "))
+smartphone = float(input("Enter smartphone price: "))
+smart_watch = float(input("Enter smart watch price: "))
 
-total=shoes+clothes+smartphone+smart_watch
+total = shoes + clothes + smartphone + smart_watch
 
-print("\n-------purchase details-------")
-print("shoes:Rs.",shoes)
-print("clothes:Rs.",clothes)
-print("smartphone:Rs.",smartphone)
-print("smartwatch:Rs.",smart_watch)
-print("total purchase amount:Rs",total)
+print("\n----- PURCHASE DETAILS -----")
+print("Shoes: Rs.", shoes)
+print("Clothes: Rs.", clothes)
+print("Smartphone: Rs.", smartphone)
+print("Smart Watch: Rs.", smart_watch)
+print("Total Purchase Amount: Rs.", total)
