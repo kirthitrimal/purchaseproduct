@@ -11,3 +11,5 @@ print("Clothes: Rs.", clothes)
 print("Smartphone: Rs.", smartphone)
 print("Smart Watch: Rs.", smart_watch)
 print("Total Purchase Amount: Rs.", total)
+
+# Product purchase application updated successfully
